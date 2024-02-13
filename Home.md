@@ -11,7 +11,7 @@ Welcome to the calixto-rz-atf wiki!
 ```shell
 git clone https://github.com/eaglelinuxplatform/calixto-rz-flashwriter.git
 ```
-## Building the image
+## Building the ATF
 
 ```shell
 cd calixto-rz-flashwriter
@@ -23,8 +23,8 @@ cd calixto-rz-flashwriter
 make -j$(nproc) PLAT=g2l BOARD=CALIXTO_RZG2L_{SOM}_{DDR} all
 ```
 >[!Note]
->DDR values are 1GB,2GB
->SOM values are OPTIMA,VERSA
+> * DDR values are 1GB,2GB
+> * SOM values are OPTIMA,VERSA
 
 
 >ATF (debug) instead:
@@ -33,8 +33,8 @@ make -j$(nproc) PLAT=g2l BOARD=CALIXTO_RZG2L_{SOM}_{DDR} all
 make -j$(nproc) PLAT=g2l BOARD=CALIXTO_RZG2L_{SOM}_{DDR} DEBUG=1 all
 ```
 >[!Note]
->DDR values are 1GB,2GB 
->SOM values are OPTIMA,VERSA
+> * DDR values are 1GB,2GB 
+> * SOM values are OPTIMA,VERSA
 
 >Binaries (bl2.bin and bl31.bin) are located in the build/g2l/release|debug folder.
 We have to combine bl2.bin with boot parameters, we can use this simple bash script to do that:
@@ -47,12 +47,14 @@ We have to combine bl2.bin with boot parameters, we can use this simple bash scr
 ./bootp.sh
 ```
 
->Make the fip creation tool:
+## Make the fip creation tool:
 
 ```shell
 cd tools/fiptool
 make -j$(nproc) plat=g2l
 ```
+## Creating image
+
 >Now we can create the fip file by combining the bl31.bin and u-boot.bin (refer to this section and copy the .bin in the ATF root folder):
 
 ```shell
