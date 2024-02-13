@@ -9,7 +9,7 @@ Welcome to the calixto-rz-atf wiki!
 >Clone the atf repository 
 
 ```shell
-git clone https://github.com/eaglelinuxplatform/calixto-rz-flashwriter.git
+git clone https://github.com/eaglelinuxplatform/calixto-rz-atf.git
 ```
 ## Building the ATF
 
