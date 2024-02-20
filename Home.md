@@ -42,6 +42,7 @@ We have to combine bl2.bin with boot parameters, we can use this simple bash scr
 [bootp.sh](https://github.com/eaglelinuxplatform/calixto-rz-atf/blob/v2.7/rz/build/g2l/release/bootp.sh)
 
 >run this script by using 
+>if this script is not available in the folder then copy the contents of the script and make a .sh file and run it.
 
 ```shell
 ./bootp.sh
