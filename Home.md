@@ -14,7 +14,7 @@ git clone https://github.com/eaglelinuxplatform/calixto-rz-atf.git
 ## Building the ATF
 
 ```shell
-cd calixto-rz-flashwriter
+cd calixto-rz-atf
 ```
 
 >Build Commands: ATF (release) can be built by giving the following command:
