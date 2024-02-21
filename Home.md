@@ -31,7 +31,7 @@ make -j$(nproc) PLAT=g2l BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} all
 >ATF (debug) instead:
 
 ```shell
-make -j$(nproc) PLAT=g2l BOARD=CALIXTO_RZG2L_{SOM}_{DDR} DEBUG=1 all
+make -j$(nproc) PLAT=g2l BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} DEBUG=1 all
 ```
 >[!Note]
 > * DDR values are 1GB,2GB 
