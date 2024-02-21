@@ -20,11 +20,12 @@ cd calixto-rz-atf
 >Build Commands: ATF (release) can be built by giving the following command:
 
 ```shell
-make -j$(nproc) PLAT=g2l BOARD=CALIXTO_RZG2L_{SOM}_{DDR} all
+make -j$(nproc) PLAT=g2l BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} all
 ```
 >[!Note]
 > * DDR values are 1GB,2GB
 > * SOM values are OPTIMA,VERSA
+> * CHIP values are RZG2L,RZV2L
 
 
 >ATF (debug) instead:
@@ -35,6 +36,7 @@ make -j$(nproc) PLAT=g2l BOARD=CALIXTO_RZG2L_{SOM}_{DDR} DEBUG=1 all
 >[!Note]
 > * DDR values are 1GB,2GB 
 > * SOM values are OPTIMA,VERSA
+> * CHIP values are RZG2L,RZV2L
 
 >Binaries (bl2.bin and bl31.bin) are located in the build/g2l/release|debug folder.
 We have to combine bl2.bin with boot parameters, we can use this simple bash script to do that:
