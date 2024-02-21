@@ -31,7 +31,7 @@ make -j$(nproc) PLAT=g2l BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} all
 >ATF (debug) instead:
 
 ```shell
-make -j$(nproc) PLAT=g2l BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} DEBUG=1 all
+make -j$(nproc) PLAT=g2l BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} DEBUG=1 all   #platform should be g2l/v2l based on the chip you select
 ```
 >[!Note]
 > * DDR values are 1GB,2GB 
@@ -55,7 +55,7 @@ We have to combine bl2.bin with boot parameters, we can use this simple bash scr
 
 ```shell
 cd tools/fiptool
-make -j$(nproc) plat=g2l
+make -j$(nproc) plat=g2l #platform should be g2l/v2l based on the chip you select
 ```
 ## Creating image
 
