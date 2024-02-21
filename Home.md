@@ -31,9 +31,10 @@ make -j$(nproc) PLAT=g2l BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} all #platform should b
 >ATF (debug) instead:
 
 ```shell
-make -j$(nproc) PLAT=g2l BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} DEBUG=1 all   #platform should be g2l/v2l based on the chip you select
+make -j$(nproc) PLAT={plat} BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} DEBUG=1 all   #platform should be g2l/v2l based on the chip you select
 ```
 >[!Note]
+> * plat values are g2l,v2l
 > * DDR values are 1GB,2GB 
 > * SOM values are OPTIMA,VERSA
 > * CHIP values are RZG2L,RZV2L
@@ -55,16 +56,22 @@ We have to combine bl2.bin with boot parameters, we can use this simple bash scr
 
 ```shell
 cd tools/fiptool
-make -j$(nproc) plat=g2l #platform should be g2l/v2l based on the chip you select
+make -j$(nproc) plat={plat} 
 ```
+>[!Note]
+> * platform should be g2l/v2l based on the chip you select
+
 ## Creating image
 
 >Now we can create the fip file by combining the bl31.bin and u-boot.bin (refer to this section and copy the .bin in the ATF root folder):
 
 ```shell
 cd ../..
-tools/fiptool/fiptool create --align 16 --soc-fw build/g2l/release|debug/bl31.bin --nt-fw u-boot.bin fip.bin
+tools/fiptool/fiptool create --align 16 --soc-fw build/{plat}/release|debug/bl31.bin --nt-fw u-boot.bin fip.bin
 ```
+>[!Note]
+> * platform should be g2l/v2l based on the chip you select
+
 >bl2_bp.bin and fip.bin are the files that have to be programmed using Flash Writer. Actually .srec may be more handy, they can be converted by using the following commands:
 
 ```shell
