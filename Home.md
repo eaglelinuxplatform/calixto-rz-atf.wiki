@@ -20,7 +20,7 @@ cd calixto-rz-atf
 >Build Commands: ATF (release) can be built by giving the following command:
 
 ```shell
-make -j$(nproc) PLAT=g2l BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} all
+make -j$(nproc) PLAT=g2l BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} all #platform should be g2l/v2l based on the chip you select
 ```
 >[!Note]
 > * DDR values are 1GB,2GB
