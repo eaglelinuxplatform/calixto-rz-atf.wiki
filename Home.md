@@ -16,7 +16,7 @@ git clone https://github.com/eaglelinuxplatform/calixto-rz-atf.git
 ```shell
 cd calixto-rz-atf
 ```
-Now go to current branch
+> Now go to current branch
 ```shell
 git checkout v2.7/rz
 ```
