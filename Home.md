@@ -24,9 +24,10 @@ git checkout v2.7/rz
 >Build Commands: ATF (release) can be built by giving the following command:
 
 ```shell
-make -j$(nproc) PLAT=g2l BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} all #platform should be g2l/v2l based on the chip you select
+make -j$(nproc) PLAT={plat} BOARD=CALIXTO_{CHIP}_{SOM}_{DDR} all #platform should be g2l/v2l based on the chip you select
 ```
 >[!Note]
+> * plat values are g2l,v2l
 > * DDR values are 1GB,2GB
 > * SOM values are OPTIMA,VERSA
 > * CHIP values are RZG2L,RZV2L
